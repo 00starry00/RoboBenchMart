@@ -1,0 +1,27 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.vscode/
+.hydra/
+outputs/
+output/
+assets*/
+!conf/assets
+!dsynth/assets
+!docs/assets
+generated_envs/
+demo_envs/
+models/
+.env
+*.key
+*_key.txt
+ds_key.txt
+*.mp4
+*.h5
+*.jpg
+*.json
+*.csv
+
+# Demo assets
+!demo/videos/*.mp4
+!demo/figures/*.png
